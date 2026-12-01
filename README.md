@@ -148,6 +148,14 @@ uv run pytest && uv run ruff check src tests
   Association* 89(428).
 * Grinold, R. and Kahn, R. (2000). *Active Portfolio Management*, 2nd ed. McGraw-Hill.
 
+## Disclaimer
+
+Research code, written to answer one question and report the result. Nothing here is investment advice. This project is not affiliated with or endorsed by any company, platform or data provider named in it.
+
 ## Licence
 
 MIT, Emilio Gappa, 2026. Model weights and raw data are not included.
+
+---
+
+Built and maintained by [Emilio Gappa](https://gappa.me) · [LinkedIn](https://www.linkedin.com/in/emiliogappa/)
