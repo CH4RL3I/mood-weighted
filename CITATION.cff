@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "mood-weighted"
+abstract: "News sentiment as Black-Litterman views, tested out of sample: the information coefficient is about zero and it trails equal weight after costs."
+authors:
+  - family-names: Gappa
+    given-names: Emilio
+repository-code: "https://github.com/CH4RL3I/mood-weighted"
+url: "https://gappa.me"
+license: MIT
+version: "v0.1.0"
+date-released: "2026-10-03"
