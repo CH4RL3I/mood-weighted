@@ -64,7 +64,8 @@ def bucket_returns(panel: pd.DataFrame, n_bins: int) -> tuple[pd.DataFrame, pd.S
 
 def max_drawdown(ret: pd.Series) -> float:
     eq = (1 + ret).cumprod()
-    return float((eq / eq.cummax() - 1).min())
+    peak = eq.cummax().clip(lower=1.0)
+    return float((eq / peak - 1).min())
 
 
 def perf(ret: pd.Series) -> dict:
